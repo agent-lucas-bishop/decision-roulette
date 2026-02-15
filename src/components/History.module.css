@@ -1,0 +1,48 @@
+.container {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 0.95rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--bg-card);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.result {
+  font-weight: 600;
+  flex: 1;
+}
+
+.wheel {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.reaction {
+  font-size: 1rem;
+}
+
+.time {
+  color: var(--text-dim);
+  font-size: 0.75rem;
+}

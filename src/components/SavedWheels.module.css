@@ -1,0 +1,68 @@
+.container {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 0.95rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--bg-card);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.item:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--gold-dim);
+}
+
+.dots {
+  display: flex;
+  gap: 3px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.name {
+  flex: 1;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.count {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.delBtn {
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 1.1rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.delBtn:hover {
+  color: var(--accent);
+}
